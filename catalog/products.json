@@ -1,8 +1,24 @@
 {
-  "synced_at": "2026-12-05T14:22:36+00:00",
+  "synced_at": "2026-12-06T14:25:37+00:00",
   "store": "https://sheekposh.com",
-  "count": 354,
+  "count": 355,
   "products": [
+    {
+      "key": "natural-skin-3-piece-plain-pashmina-suit-with-chantilly-applique-work-shawl",
+      "handle": "natural-skin-3-piece-plain-pashmina-suit-with-chantilly-applique-work-shawl",
+      "title": "Natural Skin 3-Piece Plain Pashmina Suit with Chantilly & Appliqué Work Shawl",
+      "variant_title": null,
+      "product_type": "",
+      "tags": [],
+      "created_at": "2026-12-05T21:19:17+05:00",
+      "price": 7299.0,
+      "compare_at_price": 10999.0,
+      "url": "https://sheekposh.com/products/natural-skin-3-piece-plain-pashmina-suit-with-chantilly-applique-work-shawl",
+      "description": "Natural skin plain pashmina shirt and trouser fabric, paired with a Chantilly & Appliqué Work Shawl. Unstitched 3-piece, ready for winter. 5 Yards Plain Fabric For Shirt & Trouser Width 45 Inches Premium Pashmina 4 Side Border Chantilly & Appliqué Work Shawl (90x45) Premium Quality Fabric Soft, Warm & Comfortable Perfect for Winter Wear, Casual Gatherings & Festive Occasions Easy Return & Exchange Policy Cash on Delivery Available Across Pakistan Free Delivery Nationwide",
+      "image_source_url": "https://cdn.shopify.com/s/files/1/0746/7279/9875/files/DC3F5C7B-F01D-42F9-8180-45F6F8CE97EB.png?v=1796487688",
+      "image_file": "catalog/images/natural-skin-3-piece-plain-pashmina-suit-with-chantilly-applique-work-shawl.jpg",
+      "image_raw_url": "https://raw.githubusercontent.com/aqib1401/sheekposh-posts/main/catalog/images/natural-skin-3-piece-plain-pashmina-suit-with-chantilly-applique-work-shawl.jpg"
+    },
     {
       "key": "mustard-plain-pashmina-3pc-suit-with-handmade-needle-work-shawl",
       "handle": "mustard-plain-pashmina-3pc-suit-with-handmade-needle-work-shawl",
@@ -21,25 +37,6 @@
       "image_source_url": "https://cdn.shopify.com/s/files/1/0746/7279/9875/files/C924F957-12FF-4466-9430-AD50335C80AE.png?v=1796200899",
       "image_file": "catalog/images/mustard-plain-pashmina-3pc-suit-with-handmade-needle-work-shawl.jpg",
       "image_raw_url": "https://raw.githubusercontent.com/aqib1401/sheekposh-posts/main/catalog/images/mustard-plain-pashmina-3pc-suit-with-handmade-needle-work-shawl.jpg"
-    },
-    {
-      "key": "plain-pashmina-3pc-suit-with-handmade-needle-work-shawl",
-      "handle": "plain-pashmina-3pc-suit-with-handmade-needle-work-shawl",
-      "title": "Tea Pink Plain Pashmina 3Pc Suit With Handmade Needle Work Shawl",
-      "variant_title": null,
-      "product_type": "",
-      "tags": [
-        "Winter Suits",
-        "Winter Suits > Pashmina Handmade Needle Work 3Pc Suits"
-      ],
-      "created_at": "2026-12-02T13:38:14+05:00",
-      "price": 4499.0,
-      "compare_at_price": 6000.0,
-      "url": "https://sheekposh.com/products/plain-pashmina-3pc-suit-with-handmade-needle-work-shawl",
-      "description": "Tea pink plain pashmina fabric for shirt and trouser (5 yards) with a kacha tanka needle work shawl, 90 × 45 inches. 5 Yards Plain Fabric For Shirt & Trouser Width 45 Inches Premium Kashmiri Kancha Tanka Embroidery On Print Shawl (90x45) Premium Quality Fabric Soft, Warm & Comfortable Perfect for Winter Wear, Casual Gatherings & Festive Occasions Easy Return & Exchange Policy Cash on Delivery Available Across Pakistan Free Delivery Nationwide",
-      "image_source_url": "https://cdn.shopify.com/s/files/1/0746/7279/9875/files/6C2AA06C-ED72-45AF-A3F5-C30A544CC275.png?v=1796200731",
-      "image_file": "catalog/images/plain-pashmina-3pc-suit-with-handmade-needle-work-shawl.jpg",
-      "image_raw_url": "https://raw.githubusercontent.com/aqib1401/sheekposh-posts/main/catalog/images/plain-pashmina-3pc-suit-with-handmade-needle-work-shawl.jpg"
     },
     {
       "key": "beige-skin-heritage-hand-woven-kani-pashmina-wool-2-piece-kaftan-set-d3",
@@ -741,6 +738,22 @@
       "image_source_url": "https://cdn.shopify.com/s/files/1/0746/7279/9875/files/FC6BAE85-03C9-4613-B283-7F7358CD0F9C.png?v=1794576847",
       "image_file": "catalog/images/tea-pink-3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy.jpg",
       "image_raw_url": "https://raw.githubusercontent.com/aqib1401/sheekposh-posts/main/catalog/images/tea-pink-3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy.jpg"
+    },
+    {
+      "key": "3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy-3",
+      "handle": "3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy-3",
+      "title": "Maroon 3-Piece Plain Pashmina Suit with Full Embroidered Pashmina Shawl",
+      "variant_title": null,
+      "product_type": "",
+      "tags": [],
+      "created_at": "2026-11-13T18:32:14+05:00",
+      "price": 6699.0,
+      "compare_at_price": 9000.0,
+      "url": "https://sheekposh.com/products/3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy-3",
+      "description": "Plain pashmina shirt and trouser fabric, paired with a full embroidered pashmina Shawl. Unstitched 3-piece, ready for winter. 5 Yards Plain Fabric For Shirt & Trouser Width 45 Inches Premium Pashmina full embroidered Shawl (90x45) Premium Quality Fabric Soft, Warm & Comfortable Perfect for Winter Wear, Casual Gatherings & Festive Occasions Easy Return & Exchange Policy Cash on Delivery Available Across Pakistan Free Delivery Nationwide",
+      "image_source_url": "https://cdn.shopify.com/s/files/1/0746/7279/9875/files/8BA99402-B2B4-4918-A050-6D6809299962.png?v=1794576763",
+      "image_file": "catalog/images/3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy-3.jpg",
+      "image_raw_url": "https://raw.githubusercontent.com/aqib1401/sheekposh-posts/main/catalog/images/3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy-3.jpg"
     },
     {
       "key": "off-white-with-brown-3-piece-plain-pashmina-suit-with-full-embroidered-pashmina-shawl-copy",
