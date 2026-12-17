@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-16T15:58:47+00:00",
+  "synced_at": "2026-12-17T11:41:01+00:00",
   "store": "https://sheekposh.com",
-  "count": 368,
+  "count": 367,
   "products": [
     {
       "key": "dark-purple-premium-kashmiri-kani-pashmina-3pc-suit",
@@ -3403,22 +3403,6 @@
       "image_source_url": "https://cdn.shopify.com/s/files/1/0746/7279/9875/files/Unstitched_Khaki_Fabric_Collection.png?v=1791365487",
       "image_file": "catalog/images/black-plain-pashmina-suit--dark-skin.jpg",
       "image_raw_url": "https://raw.githubusercontent.com/aqib1401/sheekposh-posts/main/catalog/images/black-plain-pashmina-suit--dark-skin.jpg"
-    },
-    {
-      "key": "black-plain-pashmina-suit--skin-grey",
-      "handle": "black-plain-pashmina-suit",
-      "title": "Plain Pashmina Suit",
-      "variant_title": "Skin Grey",
-      "product_type": "",
-      "tags": [],
-      "created_at": "2026-09-22T11:53:02+05:00",
-      "price": 2999.0,
-      "compare_at_price": null,
-      "url": "https://sheekposh.com/products/black-plain-pashmina-suit?variant=50525935304835",
-      "description": "Plain pashmina fabric, 5 yards at 45 inches wide, enough for a shirt and trouser. Wear it plain or send it for embroidery. Soft & Premium Plain Pashmina Fabric 5 Yards | 45 Inches Width Perfect for Plain Suits & Embroidery Work Guaranteed Colour Quality Wash with Cold Water Only Avoid Warm/Hot Water",
-      "image_source_url": "https://cdn.shopify.com/s/files/1/0746/7279/9875/files/Beige_Unstitched_Fabric_Collection.png?v=1791365487",
-      "image_file": "catalog/images/black-plain-pashmina-suit--skin-grey.jpg",
-      "image_raw_url": "https://raw.githubusercontent.com/aqib1401/sheekposh-posts/main/catalog/images/black-plain-pashmina-suit--skin-grey.jpg"
     },
     {
       "key": "black-plain-pashmina-suit--dark-grey",
